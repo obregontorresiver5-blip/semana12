@@ -1,0 +1,18 @@
+Entidad: Causa
+Campos:
+- id
+- titulo
+- descripcion
+- fecha
+- contador_apoyos
+Propósito: Almacenar la información principal de cada causa comunitaria creada en la plataforma.
+
+Entidad: Apoyo
+Campos:
+- id
+- causa_id
+- nombre
+- fecha
+Propósito: Registrar cada apoyo que un ciudadano da a una causa específica.
+
+Relación: Una Causa puede tener muchos Apoyos. Cada Apoyo pertenece a una sola Causa.

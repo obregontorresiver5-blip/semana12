@@ -1,0 +1,8 @@
+Flujo del sistema "Petición en 3 Clics":
+
+1. Un ciudadano ingresa a la plataforma y crea una nueva causa comunitaria con título y descripción.
+2. La causa se guarda en la base de datos y queda visible para otros usuarios.
+3. Otros ciudadanos pueden apoyar la causa con un solo clic.
+4. El sistema cuenta automáticamente los apoyos recibidos por cada causa.
+5. Cuando se alcanza la meta de apoyos, el sistema genera automáticamente un documento PDF con la petición formal.
+6. Se envía una notificación automática a los participantes informando que la petición está lista para descargar.

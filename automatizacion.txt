@@ -1,0 +1,14 @@
+Automatización con n8n o Telegram:
+
+Evento que activa la automatización: Cuando una causa alcanza los apoyos necesarios o cuando se genera el PDF de la petición.
+
+Mensaje que se envía: 
+"Alerta: La causa 'Título de la causa' ya alcanzó los apoyos necesarios. Se ha generado el documento PDF formal. Puedes descargarlo aquí: [enlace]"
+
+Información que NO debe enviarse por seguridad:
+- Números de cédula
+- Teléfonos personales
+- Direcciones exactas
+- Correos electrónicos
+- Datos sensibles de los firmantes
+Solo se debe enviar el título de la causa, número de apoyos y enlace al PDF.

@@ -1,0 +1,8 @@
+Durante el curso aprendí que la tecnología es una herramienta poderosa para fortalecer la participación ciudadana y la organización comunitaria.
+Entendí cómo una plataforma digital permite que las personas propongan causas, apoyen iniciativas y hagan seguimiento de forma transparente.
+
+Aprendí a integrar backend con Node.js, conectar una base de datos, proteger rutas con autenticación y diseñar una interfaz básica.
+También comprendí la importancia de generar documentos PDF automáticos para formalizar peticiones y usar herramientas como n8n o Telegram para automatizar notificaciones.
+
+Este proyecto me enseñó que programar no es solo escribir código, sino pensar en cómo la tecnología puede resolver problemas reales de la comunidad.
+Ahora sé cómo unir base de datos, seguridad, automatización y comunicación para crear una solución completa llamada "Petición en 3 Clics".
